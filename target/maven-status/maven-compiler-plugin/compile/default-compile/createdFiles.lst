@@ -1,0 +1,4 @@
+com\mycompany\web_login\JakartaRestConfiguration.class
+com\mycompany\web_login\Login.class
+com\mycompany\web_login\Register.class
+com\mycompany\web_login\resources\JakartaEE10Resource.class
